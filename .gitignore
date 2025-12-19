@@ -25,6 +25,8 @@ cache/*.pkl
 
 # Development files
 SUMMARY.md
+CLAUDE.md
+TODO.md
 
 # OS
 .DS_Store
