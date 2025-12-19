@@ -1,0 +1,44 @@
+{
+  "templates": [
+    {
+      "id": "interleaved_folder_basename",
+      "name": "Interleaved by Folder, Sorted by Filename",
+      "description": "Randomly interleave folders, then sort files within each folder by basename. Example: folder3/a.mp4, folder1/a.mp4, folder2/b.mp4, folder3/b.mp4...",
+      "sort_keys": [
+        ["files.0.parent_folder.path", "interleaved"],
+        ["files.0.basename", "asc"]
+      ],
+      "is_builtin": true
+    },
+    {
+      "id": "interleaved_folder_path",
+      "name": "Interleaved by Folder, Sorted by Full Path",
+      "description": "Sort by full file path, but randomly interleave folders",
+      "sort_keys": [
+        ["files.0.parent_folder.path", "interleaved"],
+        ["files.0.path", "asc"]
+      ],
+      "is_builtin": true
+    },
+    {
+      "id": "random_folder_rating_desc",
+      "name": "Random Folders, Rating Descending",
+      "description": "Randomly shuffle folders, then sort by rating (highest first) within each folder",
+      "sort_keys": [
+        ["files.0.parent_folder.path", "random"],
+        ["rating100", "desc"]
+      ],
+      "is_builtin": true
+    },
+    {
+      "id": "random_studio_rating_desc",
+      "name": "Random Studios, Rating Descending",
+      "description": "Randomly shuffle studios, then sort by rating (highest first) within each studio",
+      "sort_keys": [
+        ["studio.name", "random"],
+        ["rating100", "desc"]
+      ],
+      "is_builtin": true
+    }
+  ]
+}

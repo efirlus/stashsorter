@@ -1,0 +1,39 @@
+# Environment variables
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+logs/*.log
+*.log
+output.log
+
+# Cache files
+cache/*.json
+cache/*.pkl
+
+# Development files
+SUMMARY.md
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Documentation (keep README.md only)
+PRD.md
+TRD.md
+docs/
+
+# Claude workspace
+.claude/
